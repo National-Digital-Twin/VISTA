@@ -1,3 +1,7 @@
+![OSPO compliance](https://raw.githubusercontent.com/National-Digital-Twin/ndt-overwatch/sync/governance-badges/repositories/VISTA/ospo-compliance.svg) ![Days since last commit to develop branch](https://raw.githubusercontent.com/National-Digital-Twin/ndt-overwatch/sync/governance-badges/repositories/VISTA/develop-activity.svg) ![Last checked](https://raw.githubusercontent.com/National-Digital-Twin/ndt-overwatch/sync/governance-badges/repositories/VISTA/last-checked.svg)
+
+[![SonarQube Cloud](https://sonarcloud.io/images/project_badges/sonarcloud-light.svg)](https://sonarcloud.io/summary/new_code?id=National-Digital-Twin_vista)
+
 # README
 
 **Repository:** `VISTA`\
