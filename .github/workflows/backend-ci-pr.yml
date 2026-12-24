@@ -19,7 +19,7 @@ on:
 jobs:
   dependencies:
     name: Dependency Checks
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
     strategy:
       matrix:
@@ -139,7 +139,7 @@ jobs:
 
   testing:
     name: Unit Testing
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     services:
       postgres:
         image: postgis/postgis:16-3.4
